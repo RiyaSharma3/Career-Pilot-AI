@@ -1,7 +1,7 @@
 
-# 🚀 PathFinder-AI
+# 🚀 Career Pilot-AI
 
-**PathFinder-AI** is an intelligent course-to-career recommender system that helps users identify their most suitable tech role (e.g., ML Engineer, Data Analyst, Full Stack Developer) based on the courses they've taken — and suggests curated courses and GitHub repositories to accelerate their career path.
+**Career Pilot-AI** is an intelligent course-to-career recommender system that helps users identify their most suitable tech role (e.g., ML Engineer, Data Analyst, Full Stack Developer) based on the courses they've taken — and suggests curated courses and GitHub repositories to accelerate their career path.
 
 ---
 
